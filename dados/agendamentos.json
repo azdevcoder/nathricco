@@ -1904,13 +1904,6 @@
     "backgroundColor": "#1a73e8"
   },
   {
-    "id": "ID-1796688888170",
-    "title": "Valdirene - Reconstrução",
-    "start": "2026-12-09T15:00:00-03:00",
-    "end": "2026-12-09T16:00:00-03:00",
-    "backgroundColor": "#1a73e8"
-  },
-  {
     "id": "ID-1796688946756",
     "title": "Rayssa - Desing",
     "start": "2026-12-10T16:00:00-03:00",
@@ -1957,6 +1950,13 @@
     "title": "Gleice  - Desing c/ Henna",
     "start": "2026-12-19T13:00:00-03:00",
     "end": "2026-12-19T14:00:00-03:00",
+    "backgroundColor": "#1a73e8"
+  },
+  {
+    "id": "ID-1796688888170",
+    "title": "Valdirene - Reconstrução",
+    "start": "2026-12-12T14:00:00-03:00",
+    "end": "2026-12-12T15:00:00-03:00",
     "backgroundColor": "#1a73e8"
   }
 ]
